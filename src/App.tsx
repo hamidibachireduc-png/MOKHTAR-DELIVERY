@@ -216,8 +216,8 @@ export default function App() {
                   <div className="h-full min-h-[300px] rounded-2xl overflow-hidden border border-neutral-200 bg-neutral-100 relative">
                     {!posterError ? (
                       <img
-                        src={`${import.meta.env.BASE_URL}assets/aistudio/image_efbd63f0.png`}
-                        alt="ملصق خدمة التوصيل مع مختار داخل بلدية الجلفة - 0798913755"
+                        src={`${import.meta.env.BASE_URL}assets/aistudio/image_31041394.png`}
+                        alt="ملصق خدمة التوصيل مع مختار داخل بلدية الجلفة - 0798973755"
                         referrerPolicy="no-referrer"
                         onError={() => setPosterError(true)}
                         className="w-full h-full object-cover object-center lg:max-h-[440px]"

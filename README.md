@@ -8,7 +8,7 @@
 - **ملف التشغيل والنشر التلقائي على GitHub Pages:** `.github/workflows/deploy-pages.yml`
 - **إعداد المسار النسبي للبناء (`base: './'`):** `vite.config.ts`
 - **الشعار المعتمد:** `src/components/BrandLogo.tsx`
-- **صورة الحملة الإعلانية:** `public/assets/aistudio/image_efbd63f0.png`
+- **صورة الحملة الإعلانية:** `public/assets/aistudio/image_31041394.png`
 - **خريطة جوجل وتتبع المسار في الجلفة:** `src/components/DjelfaMapTracker.tsx`
 - **حاسبة التكلفة ونموذج الطلب المفتوح:** `src/components/OrderBuilder.tsx`
 

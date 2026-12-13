@@ -153,7 +153,7 @@ export function OrderBuilder({
     }
 
     if (!isValidAlgerianPhone(trimmedPhone)) {
-      setFormError('يرجى إدخال رقم هاتف جزائري صحيح مكون من 10 أرقام (مثال: 0798913755).');
+      setFormError('يرجى إدخال رقم هاتف جزائري صحيح مكون من 10 أرقام (مثال: 0798973755).');
       return;
     }
 
