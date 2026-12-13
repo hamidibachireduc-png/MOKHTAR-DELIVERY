@@ -216,7 +216,7 @@ export default function App() {
                   <div className="h-full min-h-[300px] rounded-2xl overflow-hidden border border-neutral-200 bg-neutral-100 relative">
                     {!posterError ? (
                       <img
-                        src="/assets/aistudio/image_efbd63f0.png"
+                        src={`${import.meta.env.BASE_URL}assets/aistudio/image_efbd63f0.png`}
                         alt="ملصق خدمة التوصيل مع مختار داخل بلدية الجلفة - 0798913755"
                         referrerPolicy="no-referrer"
                         onError={() => setPosterError(true)}
