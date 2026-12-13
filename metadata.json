@@ -1,0 +1,6 @@
+{
+  "name": "مختار للتوصيل - الجلفة",
+  "description": "خدمة التوصيل السريع المفتوحة داخل بلدية الجلفة: توصيل الطلبات، الطرود، المشتريات، وقضاء الحاجيات مباشرة دون تسجيل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
